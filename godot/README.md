@@ -6,14 +6,14 @@ Godot 4（C# 为主）的学习记录，按主题分子目录存放。新增笔�
 
 ```
 godot/
-├── nodes/      节点与场景用法（4 篇）
+├── nodes/      节点与场景用法（5 篇）
 ├── signals/    信号与事件（3 篇）
 ├── animation/  动画（1 篇）
 ├── tooling/    工具链与 IDE（1 篇）
 └── README.md   本文件
 ```
 
-预留类目（有内容时再建）：`scripts/`（示例脚本）、`shaders/`、`physics/`、`input/`、`ui/`、`export/`、`misc/`。
+预留类目（有内容时再建）：`scripts/`（常用脚本套路）、`shaders/`、`physics/`、`input/`、`ui/`、`export/`、`misc/`。
 
 ## 笔记索引
 
@@ -33,6 +33,7 @@ godot/
 | [timer-node-cooldown.md](./nodes/timer-node-cooldown.md) | Timer 节点做射击冷却：场景里 `wait_time` + `one_shot` 配置、`IsStopped()` 当门锁的写法、`Start/Stop/TimeLeft/Paused` 与 Timeout 信号；对比手动累加 delta 的写法与常见踩坑 |
 | [3d-forward-axis-and-basis.md](./nodes/3d-forward-axis-and-basis.md) | 3D 方向约定：为什么「前」是 -Z（右手系 / Camera3D 看 -Z / LookAt 对齐 -Z）；Basis 是旋转+缩放矩阵、轴取列；Basis 与 GlobalBasis、Position 与 GlobalPosition 对照表；`GlobalPosition += -GlobalBasis.Z.Normalized() * speed * delta` 及 Normalized 的必要性 |
 | [3d-local-space-and-parent-rotation.md](./nodes/3d-local-space-and-parent-rotation.md) | 3D 局部坐标系与父子变换翻转：glb 导入的 180° 补偿旋转导致 Marker3D 的 -Z 朝后、子弹朝向反了；含 .tscn 的 Transform3D 行列读法、Use Local Space 排查、GlobalTransform 赋值要点 |
+| [gridmap-mesh-library.md](./nodes/gridmap-mesh-library.md) | GridMap 与 MeshLibrary：GridMap 只认 `.tres`（积木清单），`.tscn` 只是生成它的源场景、运行时无用且不进导出包；编辑器摆赛道全流程（Select/Erase、Q/E 旋转、`cell_size` 要匹配地块模型）、运行时 `SetCellItem`/`GetCellItem`/`LocalToMap` C# API；「源场景引用已删 glb 导致重新生成失败」「cell_size 不匹配出现缝隙」等坑、判断资源有没有用的方法 |
 
 ### animation/ — 动画
 
@@ -68,6 +69,7 @@ godot/
 | 播一次攻击/受击动画 | animation/animation-tree-oneshot.md |
 | 子弹或角色朝向反了 | nodes/3d-local-space-and-parent-rotation.md |
 | 「前」到底是哪个轴、Basis 怎么用 | nodes/3d-forward-axis-and-basis.md |
+| 搞懂 GridMap / MeshLibrary、`.tscn` 和 `.tres` 的关系 | nodes/gridmap-mesh-library.md |
 | VS Code 里 Godot 项目太乱 | tooling/vscode-godot-project-display.md |
 
 ## 维护约定

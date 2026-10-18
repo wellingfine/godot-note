@@ -1,0 +1,328 @@
+{
+  "main": {
+    "id": "d004309f0687f11d",
+    "type": "split",
+    "children": [
+      {
+        "id": "08c6e2a4e2fe5dfb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ae7e74da8fd39e82",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未分类/网络同步.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "网络同步"
+            }
+          },
+          {
+            "id": "f6719cabe475f5c6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未分类/特效.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "特效"
+            }
+          },
+          {
+            "id": "fe821845f4e5ac2b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未分类/Shader基本语法.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Shader基本语法"
+            }
+          },
+          {
+            "id": "d6432361e815ebe2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未分类/Shader应用.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Shader应用"
+            }
+          },
+          {
+            "id": "26166fc9a3f04473",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未分类/GDExtension.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "GDExtension"
+            }
+          },
+          {
+            "id": "6e9ab0839d7128e6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未分类/3D基础.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "3D基础"
+            }
+          },
+          {
+            "id": "a25ddb0534b8076b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未分类/Blender协作.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Blender协作"
+            }
+          },
+          {
+            "id": "1a169579e9f961eb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未分类/godotCSharp.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "godotCSharp"
+            }
+          }
+        ],
+        "currentTab": 7
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8d9c8ae05ef7cc8a",
+    "type": "split",
+    "children": [
+      {
+        "id": "e1007607609ee4d2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e5f3fe87bf96ae27",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "3db8eadbe25bfe1f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "fbec14b84bd5e518",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1ae4007f45675073",
+    "type": "split",
+    "children": [
+      {
+        "id": "f1c3e4fab96a8e37",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "faf34f0860b52a6e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "未分类/godotCSharp.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "b719beceedc43212",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "未分类/godotCSharp.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "0f69d328c4734b1d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "dd054102447ceab2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "50e1786db6d28c29",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "未分类/godotCSharp.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "1a169579e9f961eb",
+  "lastOpenFiles": [
+    "未分类/特效.md",
+    "未分类/骨骼动画.md",
+    "未分类/特效基础.md",
+    "未分类/入门.md",
+    "未分类/导出.md",
+    "未分类/godotCSharp.md",
+    "images/Pasted image 20261018155839.png",
+    "未分类/Blender协作.md",
+    "未分类/3D基础.md",
+    "images/Pasted image 20261018155801.png",
+    "未分类/GDExtension.md",
+    "未分类/Shader应用.md",
+    "images/Pasted image 20261018155633.png",
+    "images/Pasted image 20261018155623.png",
+    "未分类/Shader基本语法.md",
+    "images/Pasted image 20261018155538.png",
+    "images/Pasted image 20261018155518.png",
+    "未分类/网络同步.md",
+    "godot/signals/csharp-signal-basics.md",
+    "未分类/节点操作.md",
+    "未分类/输入.md",
+    "未分类/UI.md",
+    "未分类/委托使用.md",
+    "未分类/工具.md",
+    "未分类/UI动画.md",
+    "images/Pasted image 20261018155303.png",
+    "images/Pasted image 20261018155254.png",
+    "images/Pasted image 20261018155245.png",
+    "images/Pasted image 20261018155236.png",
+    "未分类/安装.md",
+    "images",
+    "未分类/images",
+    "未分类",
+    "README.md",
+    "csharp/README.md"
+  ]
+}

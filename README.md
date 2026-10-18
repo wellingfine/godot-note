@@ -13,9 +13,9 @@
 
 ```
 godot-note/
-├── godot/              # Godot 学习笔记（8 篇）
+├── godot/              # Godot 学习笔记（9 篇）
 │   ├── signals/        信号与事件（3 篇）
-│   ├── nodes/          节点与场景用法（4 篇）
+│   ├── nodes/          节点与场景用法（5 篇）
 │   ├── animation/      动画（1 篇）
 │   ├── tooling/        工具链与 IDE（1 篇）
 │   └── README.md       分部索引
@@ -40,6 +40,7 @@ godot-note/
 | nodes/ | [timer-node-cooldown.md](./godot/nodes/timer-node-cooldown.md) | Timer 节点做射击冷却：`wait_time` + `one_shot` 配置、`IsStopped()` 当门锁、`Start/Stop/TimeLeft/Paused` 与 Timeout 信号；对比手动累加 delta 与常见踩坑 |
 | nodes/ | [3d-forward-axis-and-basis.md](./godot/nodes/3d-forward-axis-and-basis.md) | 3D 方向约定：为什么「前」是 -Z；Basis 是旋转+缩放矩阵、轴取列；Basis/GlobalBasis、Position/GlobalPosition 对照表；`GlobalPosition += -GlobalBasis.Z.Normalized() * speed * delta` |
 | nodes/ | [3d-local-space-and-parent-rotation.md](./godot/nodes/3d-local-space-and-parent-rotation.md) | 3D 局部坐标系与父子变换翻转：glb 导入的 180° 补偿旋转导致 Marker3D 的 -Z 朝后、子弹朝向反了；.tscn 的 Transform3D 行列读法、Use Local Space 排查、GlobalTransform 赋值 |
+| nodes/ | [gridmap-mesh-library.md](./godot/nodes/gridmap-mesh-library.md) | GridMap 与 MeshLibrary：GridMap 只认 `.tres`（积木清单），`.tscn` 只是生成它的源场景、运行时无用且不进导出包；编辑器摆赛道全流程（Select/Erase、Q/E 旋转、`cell_size` 匹配地块模型）、运行时 `SetCellItem`/`GetCellItem` C# API；「源场景引用已删 glb 导致重新生成失败」「cell_size 不匹配出现缝隙」等坑、判断资源有没有用的方法 |
 | animation/ | [animation-tree-oneshot.md](./godot/animation/animation-tree-oneshot.md) | AnimationTree 播放一次性动画：OneShot 的 0 号口常态 / 1 号口插播、动画名是 `库名/动画名`、`parameters/OneShot/request` 的 None/Fire/Abort、C# `Set()` 写法与命中→Mob→BatModel 调用链；Active 默认关闭的坑 |
 | tooling/ | [vscode-godot-project-display.md](./godot/tooling/vscode-godot-project-display.md) | VS Code 里让 Godot 项目看着不乱：`.import` / `.uid` 为什么不能进 `.gitignore` 只能靠 `files.exclude` 隐藏；五种排除机制的分工；`explorer.fileNesting` 折叠；`.vscode` 被忽略时如何共享配置 |
 
