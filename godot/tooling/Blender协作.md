@@ -1,3 +1,5 @@
+# Blender glb 协作流程
+
 blender节点的命名规则
 
 导入glb 模型时，先右键 new Inherited Scene，创建一个新的tscn，（这个里面的节点变更不了，因为绑定了原glb文件）

@@ -1,3 +1,5 @@
+# Shader 实用技巧
+
 
 dot(uv,uv)  二维就是 x平方+y平方
 

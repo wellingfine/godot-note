@@ -1,3 +1,5 @@
+# GlobalClass、Vector3 值类型与 nullable
+
 
 `[GlobalClass]` = 让 Godot 编辑器认识你的 C# 类
 

@@ -27,7 +27,7 @@ AI（以及人）在本仓库写入、修改、删除笔记时，必须遵守以
 示例：
 
 ```markdown
-| nodes/ | [timer-node-cooldown.md](./nodes/timer-node-cooldown.md) | Timer 节点做射击冷却：`wait_time` + `one_shot` 配置、`IsStopped()` 当门锁、`Start/Stop/TimeLeft/Paused` 与 Timeout 信号；对比手动累加 delta 与常见踩坑 |
+| nodes/ | [Timer冷却.md](./nodes/Timer冷却.md) | Timer 节点做射击冷却：`wait_time` + `one_shot` 配置、`IsStopped()` 当门锁、`Start/Stop/TimeLeft/Paused` 与 Timeout 信号；对比手动累加 delta 与常见踩坑 |
 ```
 
 入门级 / 推荐首选的笔记，在标题后加 ⭐。
@@ -36,11 +36,11 @@ AI（以及人）在本仓库写入、修改、删除笔记时，必须遵守以
 
 - Godot 引擎相关 → `godot/<主题>/`，C# / .NET 语言相关 → `csharp/<主题>/`。
 - 两者交叉（如 Godot 的 C# 信号）→ 按**主要受众**归类，Godot 用法放 `godot/`，纯语言特性放 `csharp/`。
-- 文件名：简短英文小写 + 连字符，描述主题，如 `csharp-signal-basics.md`。
+- 文件名：简短中文，描述主题，如 `骨骼动画.md`；专有名词（GDExtension、Timer 等）可直接用英文。改名 / 移动用 `git mv`，保留历史。
 - 已有类目优先复用；确需新建目录时，同步在分部 `README.md` 登记。
 
-`godot/` 预留类目（有内容再建）：`scripts/`、`shaders/`、`physics/`、`input/`、`ui/`、`export/`、`misc/`。
-`csharp/` 预留类目：`basics/`、`oop/`、`linq/`、`async/`、`patterns/`、`samples/`、`tooling/`。
+`godot/` 暂无预留类目，新主题出现时新建目录，并在分部 `README.md` 登记。
+`csharp/` 预留类目：`oop/`、`linq/`、`async/`、`patterns/`、`samples/`。
 
 ## 4. 笔记正文要求
 
