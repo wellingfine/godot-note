@@ -13,7 +13,7 @@ godot/
 ├── ui/           界面布局与主题（2 篇）
 ├── shaders/      着色器（2 篇）
 ├── effects/      特效与粒子（1 篇）
-├── physics/      3D 与物理（1 篇）
+├── physics/      3D 与物理（2 篇）
 ├── multiplayer/  多人同步（1 篇）
 ├── export/       导出与发布（1 篇）
 ├── scripts/      C# 脚本套路（1 篇）
@@ -83,6 +83,7 @@ godot/
 | 笔记 | 内容 |
 | --- | --- |
 | [3D基础.md](./physics/3D基础.md) | 3D 与物理入门：draw call 是 CPU 向 GPU 发渲染指令（物体特别多就卡 CPU）、GPU 合并阶段与深度缓冲；右手坐标系（Y 向上、-Z 为前、X 向右）；CharacterBody3D（+ CollisionShape3D 必配如 CapsuleShape3D + MeshInstance3D）、StaticBody3D 静态碰撞、RigidBody 自带重力质量；New Inherited Scene 继承场景：父场景改动实时同步、子场景可局部 Override 不影响父 |
+| [RayCast3D.md](./physics/RayCast3D.md) | RayCast3D 射线检测：地面检测 / 射击 hitscan / AI 视线两种做法——节点（`TargetPosition` 局部坐标、`IsColliding`/`GetCollider`/`GetCollisionPoint`/`GetCollisionNormal`）与 `IntersectRay` + `PhysicsRayQueryParameters3D.Create` 即时查询；`Enabled` 默认关、结果每物理帧只刷新一次要 `ForceRaycastUpdate()`、`TargetPosition` 随父节点旋转翻转、打到自己（`ExcludeParent`/`query.Exclude`）、`IntersectRay` 必须在物理帧内调用、`CollisionMask` 不配探不到 |
 
 ### multiplayer/ — 多人同步
 
@@ -154,6 +155,7 @@ godot/
 | 子弹或角色朝向反了 | nodes/3D局部坐标与父级旋转.md |
 | 「前」到底是哪个轴、Basis 怎么用 | nodes/3D朝向与Basis.md |
 | 选物理节点（CharacterBody/StaticBody/RigidBody） | physics/3D基础.md |
+| 射线检测：地面检测 / 射击命中 / 视线判断 | physics/RayCast3D.md |
 | 搞懂 GridMap / MeshLibrary、`.tscn` 和 `.tres` 的关系 | nodes/GridMap与MeshLibrary.md |
 | 多人权威 / 客户端同步 | multiplayer/网络同步.md |
 | 导出 Windows 改图标 | export/导出.md |

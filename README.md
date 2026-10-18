@@ -13,7 +13,7 @@
 
 ```
 godot-note/
-├── godot/              # Godot 学习笔记（27 篇）
+├── godot/              # Godot 学习笔记（28 篇）
 │   ├── signals/        信号与事件（3 篇）
 │   ├── nodes/          节点与场景用法（6 篇）
 │   ├── animation/      动画（2 篇）
@@ -21,7 +21,7 @@ godot-note/
 │   ├── ui/             界面布局与主题（2 篇）
 │   ├── shaders/        着色器（2 篇）
 │   ├── effects/        特效与粒子（1 篇）
-│   ├── physics/        3D 与物理（1 篇）
+│   ├── physics/        3D 与物理（2 篇）
 │   ├── multiplayer/    多人同步（1 篇）
 │   ├── export/         导出与发布（1 篇）
 │   ├── scripts/        C# 脚本套路（1 篇）
@@ -60,6 +60,7 @@ godot-note/
 | shaders/ | [Shader应用.md](./godot/shaders/Shader应用.md) | Shader 实用技巧：`dot()` 的含义（2D 是 x²+y²、3D 是 |a‖b|cosθ）；开 Visual Shader 新建节点可以查 shader 有哪些函数 & 常量；ShaderMaterial 资源默认多实例共享，改参数会影响所有共用实例，必须开 Local to Scene |
 | effects/ | [GPU粒子特效.md](./godot/effects/GPU粒子特效.md) | GPUParticles3D 粒子特效：特效种类（texture/particle/mesh/flipbook/shader/hybrid）与设计原则（timing/shape/contrast/color）；`ParticleFlags(AlignY)`、`ParticleProcessMaterial`、DrawPasses 用 QuadMesh、`material_override` 覆盖 DrawPass 材质；blendMode Mix 透明边缘发黑用 Add；scale Curve + AlignY 做指向速度方向的箭形、ColorRamp + `Vertex Color Use As Albedo` 随寿命变色；`LocalCoords` 让粒子跟随发射者；Blender 建模做特效的 UV / 模型原点注意 |
 | physics/ | [3D基础.md](./godot/physics/3D基础.md) | 3D 与物理入门：draw call 是 CPU 向 GPU 发渲染指令（物体多卡 CPU）、GPU 合并阶段与深度缓冲；右手坐标系（Y 上、-Z 前、X 右）；CharacterBody3D/StaticBody3D/RigidBody3D 节点结构（CollisionShape3D 必配）、RigidBody 自带重力质量；New Inherited Scene 继承场景的实时同步与局部重写 |
+| physics/ | [RayCast3D.md](./godot/physics/RayCast3D.md) | RayCast3D 射线检测（地面检测 / 射击 hitscan / AI 视线）：节点用法（`TargetPosition` 局部坐标、`IsColliding`/`GetCollider`/`GetCollisionPoint`）与 `IntersectRay` + `PhysicsRayQueryParameters3D.Create` 即时查询；坑：`Enabled` 默认关、结果每物理帧只刷新一次要 `ForceRaycastUpdate()`、射线打到自己（`ExcludeParent`/`query.Exclude`）、`IntersectRay` 必须在物理帧内调用、`CollisionMask` 不配探不到 |
 | multiplayer/ | [网络同步.md](./godot/multiplayer/网络同步.md) | `Node3D.SetMultiplayerAuthority((int)peerId)` 设为权威后属性自动同步；但不该给客户端权威（客户端就能随便移动），应该用 RPC 向服务器发输入 |
 | export/ | [导出.md](./godot/export/导出.md) | Windows 导出：`editor > export > windows` 配 rcedit（electron/rcedit）改应用图标；空包体积参考：运行内存 220M、文件 92M |
 | scripts/ | [godotCSharp.md](./godot/scripts/godotCSharp.md) | `[GlobalClass]` 让编辑器认识 C# 类（必须 partial + 继承 Godot 类型）；Vector3 是值类型返回副本，`GlobalPosition.Y += 10` 不生效，要 `GlobalPosition += new Vector3(0,10,0)` 或 `with { Y = ... }`；`#nullable enable` 开空值检查（可 csproj 全局配） |
