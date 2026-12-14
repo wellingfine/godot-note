@@ -9,7 +9,7 @@ REM 0. 目录联接：把 LimboAI 源码挂成 modules/limboai
 mklink /J "E:\GodotProject\godot\modules\limboai" "E:\GodotProject\limboai"
 
 REM 1. 编译编辑器（含 .NET）
-scons platform=windows target=editor module_mono_enabled=true -j16
+python -m SCons platform=windows target=editor module_mono_enabled=true -j16
 
 REM 2. 生成胶水代码（注意产物名带 .mono.）
 bin\godot.windows.editor.x86_64.mono.exe --headless --generate-mono-glue modules/mono/glue
