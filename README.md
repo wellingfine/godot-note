@@ -13,7 +13,7 @@
 
 ```
 godot-note/
-├── godot/              # Godot 学习笔记（28 篇）
+├── godot/              # Godot 学习笔记（29 篇）
 │   ├── signals/        信号与事件（3 篇）
 │   ├── nodes/          节点与场景用法（6 篇）
 │   ├── animation/      动画（2 篇）
@@ -25,7 +25,7 @@ godot-note/
 │   ├── multiplayer/    多人同步（1 篇）
 │   ├── export/         导出与发布（1 篇）
 │   ├── scripts/        C# 脚本套路（1 篇）
-│   ├── tooling/        工具链与 IDE（5 篇）
+│   ├── tooling/        工具链与 IDE（6 篇）
 │   ├── misc/           综合杂记（1 篇）
 │   └── README.md       分部索引
 ├── csharp/             # C# 学习笔记（3 篇）
@@ -69,6 +69,7 @@ godot-note/
 | tooling/ | [Blender协作.md](./godot/tooling/Blender协作.md) | Blender glb 协作流程：导入 glb 先右键 New Inherited Scene 建新 tscn（节点绑死原 glb 不能改）、拖进主场景使用；后续改了 glb 双击重新导入即可同步；Blender 侧节点命名规则 |
 | tooling/ | [GDExtension.md](./godot/tooling/GDExtension.md) | GDExtension（C++/Go）环境搭建：Godot exe `--dump-extension-api` 生成 extension_api.json；clone godot-cpp；`python -m pip install scons`（对齐大小写用 `python -m SCons`）；编译出静态库到 `godot-cpp/bin/`；写好 SConstruct 再编译，Godot 项目里就能搜到 GDExample 节点 |
 | tooling/ | [MaterialMaker.md](./godot/tooling/MaterialMaker.md) | Material Maker：用 Godot 做的开源 PBR 材质生成工具，itch.io 下载 / GitHub 源码 |
+| tooling/ | [源码编译LimboAI.md](./godot/tooling/源码编译LimboAI.md) | 从源码把 LimboAI 编进 Godot：`mklink /J E:\GodotProject\limboai → modules/limboai`、`scons platform=windows target=editor module_mono_enabled=true -j16` 编编辑器；C# 项目接着用带 `.mono.` 的 exe 跑 `--generate-mono-glue`，`dotnet nuget add source` 注册本地源（一次性），`build_assemblies.py --push-nupkgs-local` 打 nupkg 并清 NuGet 缓存冲突版本，最后 `dotnet build --no-restore`；含胶水生成顺序、SDK 版本撞缓存、导出模板等坑 |
 | misc/ | [入门.md](./godot/misc/入门.md) | 入门综合杂记：tscn/prefab/PackedScene、万物皆 scene；Signal 必须 `EventHandler` 结尾编译后才可见、C# 不能自动生成连接（先写方法 build 再 Pick）；生命周期 `_Init→_EnterTree→_Ready→_Input→_UnhandledInput→_PhysicsProcess→_Process→_ExitTree`；`QueueFree` 销毁；自动加载单例（`_EnterTree` 里 `Instance = this`）；`[ExportGroup]` 属性分组；`user://` 存档与 `GlobalizePath`；导出不包含点开头的文件；Remote 面板；VS Code tasks/launch 用 `${env:GODOT4}` 便于协作；Godot 官方 gitignore |
 
 ### C#（[分部索引 »](./csharp)）

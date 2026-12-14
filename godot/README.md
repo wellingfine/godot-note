@@ -17,7 +17,7 @@ godot/
 ├── multiplayer/  多人同步（1 篇）
 ├── export/       导出与发布（1 篇）
 ├── scripts/      C# 脚本套路（1 篇）
-├── tooling/      工具链与 IDE（5 篇）
+├── tooling/      工具链与 IDE（6 篇）
 ├── misc/         综合杂记（1 篇）
 └── README.md     本文件
 ```
@@ -112,6 +112,7 @@ godot/
 | [Blender协作.md](./tooling/Blender协作.md) | Blender glb 协作流程：导入 glb 先右键 New Inherited Scene 创建新 tscn（里面节点绑死原 glb 变更不了）、用这个 tscn 拖进主场景保持关联；后续改了 glb 文件双击重新导入一次即可同步；Blender 侧节点命名规则 |
 | [GDExtension.md](./tooling/GDExtension.md) | GDExtension（C++ / Go）环境搭建：Godot exe `--dump-extension-api` 生成 extension_api.json；clone godot-cpp；`python -m pip install scons`（没设环境变量要对齐大小写用 `python -m SCons`）；`custom_api_file` 编译出静态库到 `godot-cpp/bin/`；写好 SConstruct 再编译一次，Godot 项目里就能搜到 GDExample 节点，极简流程完成 |
 | [MaterialMaker.md](./tooling/MaterialMaker.md) | Material Maker：用 Godot 做的开源 PBR 材质生成图片工具；itch.io 下载 / GitHub 源码 |
+| [源码编译LimboAI.md](./tooling/源码编译LimboAI.md) | 从源码把 LimboAI 编进 Godot：`mklink /J E:\GodotProject\limboai → modules/limboai`、`scons platform=windows target=editor module_mono_enabled=true -j16` 编编辑器；C# 项目接着用带 `.mono.` 后缀的 exe 跑 `--headless --generate-mono-glue`，`dotnet nuget add source` 注册本地源（一次性），`build_assemblies.py --push-nupkgs-local` 打 nupkg 并清 NuGet 缓存冲突版本，最后 `dotnet build --no-restore`；含胶水生成顺序、SDK 版本撞缓存、导出模板、PowerShell `mklink` 等坑 |
 
 ### misc/ — 综合杂记
 
@@ -165,6 +166,7 @@ godot/
 | Blender 模型导入后怎么改 / glb 更新同步 | tooling/Blender协作.md |
 | 用 C++ 写 GDExtension | tooling/GDExtension.md |
 | 找个工具生成 PBR 材质 | tooling/MaterialMaker.md |
+| 把 LimboAI 编进引擎 / 从源码编译 C# 版 Godot | tooling/源码编译LimboAI.md |
 
 ## 维护约定
 
