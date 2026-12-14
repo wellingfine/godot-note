@@ -36,6 +36,8 @@ dotnet build YourGame.csproj --no-restore
 ## 踩坑
 
 - **`dotnet build` 报 `Godot.NET.Sdk` 找不到 / 版本不匹配**：本地源没注册（第 3 步只做一次），或 csproj 里 `Godot.NET.Sdk` 的版本和编出来的 nupkg 版本对不上。源码编译的版本号由 `GODOT_VERSION_STATUS` 决定，要让 csproj 用它；第 4 步的 `--push-nupkgs-local` 会自动清缓存冲突版本，若手动打包则要删 `GodotNuGetFallbackFolder` 再 restore。
+- **编译完还有还原 / 版本怪问题**：跑 `dotnet nuget locals all --clear` 清掉 NuGet 全部本地缓存（global-packages / http-cache / temp / plugins-cache），再重新 `dotnet restore` + `dotnet build`。第 4 步的 `--push-nupkgs-local` 只清冲突版本，这条是更彻底的重置手段。
+- **SLN 也可能缓存旧引用**：游戏项目根目录的 `YourGame.sln` 由 Godot 编辑器生成，过期 / 损坏时删掉它再在 Godot 里重新构建，让编辑器重新生成；引擎侧 `modules/mono/glue/GodotSharp/GodotSharp.sln` 是 Godot 源码自带文件，一般不动，它引用的 C# 绑定由第 2 步 `--generate-mono-glue` 生成，异常时重跑第 2 步。
 - **报 glue sources missing / API mismatch**：用了不带 `.mono.` 的 exe，或改了 ClassDB 注册的类 / 方法（含升级 LimboAI）后没重跑胶水。重新执行第 2、4 步即可，不用重编 C++。
 - **编辑器里找不到 LimboAI 节点**：junction 指错目录（`E:\GodotProject\limboai` 里必须直接是 `SCsub` / `config.py` / `*.cpp`），或编译前没挂上；SCons 没扫到模块不会报错，要看编译日志确认 `modules/limboai` 参与了编译。
 - **`dotnet build --no-restore` 首次失败**：还没 restore 过。先跑一次 `dotnet restore YourGame.csproj`（或去掉 `--no-restore`），再走第 5 步。
