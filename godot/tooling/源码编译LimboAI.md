@@ -21,7 +21,7 @@ REM 4. 生成 NuGet 包并推进本地源（自动清掉缓存冲突版本）
 python modules/mono/build_scripts/build_assemblies.py --godot-output-dir=./bin --push-nupkgs-local "E:\GodotProject\godot\bin\GodotSharp\Tools\nupkgs" --godot-platform=windows
 
 REM 5. 编译游戏项目
-dotnet build YourGame.csproj --no-restore
+dotnet build
 ```
 
 ## 每一步在做什么
